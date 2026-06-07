@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.py[cod]
+users.json
+.streamlit/secrets.toml
+chroma/
+*.log
